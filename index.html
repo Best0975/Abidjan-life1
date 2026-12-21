@@ -1,26 +1,9 @@
 <!doctype html>
-<html lang="fr">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-    <meta name="theme-color" content="#101d19" />
-    <meta name="description" content="ABIDJAN LIFE — la vie au pays, comme si tu y étais." />
-    <title>ABIDJAN LIFE — Yop City</title>
-  </head>
-  <body>
-    <div id="app">
-      <div id="loading"><div class="loading-logo">ABIDJAN <b>LIFE</b></div><div class="loading-bar"><i></i></div><p>CHARGEMENT DE YOP CITY…</p></div>
-      <canvas id="game"></canvas>
-      <div id="hud" class="hidden">
-        <header class="topbar"><div class="brand">ABIDJAN <b>LIFE</b><small>YOP CITY · CÔTE D’IVOIRE</small></div><div class="pill" id="weather">☀ 08:20 · 28°</div><div class="pill money">◉ <span id="money">5 000</span> FCFA</div></header>
-        <div class="location-card"><span class="dot"></span><div><b>YOP CITY</b><small>Quartier Sicogi · Abidjan</small></div></div>
-        <div class="mission-card"><div id="nearby" class="nearby">SUIVIS LE REPÈRE JAUNE</div><small>TON OBJECTIF · <span id="mission-number">01</span></small><b id="mission-title">Un coup de main au maquis</b><p id="mission-description">Va livrer le colis au maquis Chez Awa.</p><div class="progress"><i id="progress"></i></div></div>
-        <div class="controls"><div class="stick-area" id="stick"><div class="stick-base"><div class="stick-knob" id="knob"></div></div><small>BOUGER</small></div><div class="actions"><button id="interact" class="action primary">✋<small>AGIR</small></button><button id="run" class="action">♟<small>COURIR</small></button><button id="map" class="action">▦<small>CARTE</small></button><button id="journal" class="action">▤<small>JOURNAL</small></button></div></div>
-        <div class="hint">GLISSER : CAMÉRA · JOYSTICK : BOUGER · AGIR : INTERAGIR</div>
-      </div>
-      <div id="modal" class="modal hidden"><div class="modal-panel"><button class="close" id="close-modal">×</button><small class="eyebrow">ABIDJAN LIFE · YOP CITY</small><h1 id="modal-title">Bienvenue au quartier</h1><p id="modal-text">Bienvenue !</p><div id="modal-content"></div><button id="modal-action" class="big-button">CONTINUER →</button></div></div>
-      <div id="toast" class="toast hidden"></div>
-    </div>
-    <script type="module" src="/src/main.ts"></script>
-  </body>
-</html>
+<html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><meta name="theme-color" content="#10201b"><meta name="description" content="ABIDJAN LIFE — explore Yop City, accomplis des missions et vis le quartier ivoirien en 3D."><meta name="mobile-web-app-capable" content="yes"><title>ABIDJAN LIFE — Yop City · 2.1.0</title></head>
+<body><div id="app"><div id="loading">ABIDJAN <b>LIFE</b><small>CHARGEMENT DE YOP CITY…</small></div><canvas id="game"></canvas>
+<header id="hud" class="hidden"><div class="brand">ABIDJAN <b>LIFE</b><small>YOP CITY · CÔTE D’IVOIRE</small></div><div class="pill">☀ 08:20 · 28°</div><div class="pill money">₣ <span id="money">2 500</span> FCFA</div></header>
+<section id="vitals" class="glass hidden"><div><span>FAIM</span><b id="hunger-value">100%</b><i><em id="hunger-bar"></em></i></div><div><span>SOIF</span><b id="thirst-value">100%</b><i><em id="thirst-bar"></em></i></div><div><span>ÉNERGIE</span><b id="energy-value">100%</b><i><em id="energy-bar"></em></i></div></section>
+<div id="location" class="glass hidden"><b>● YOP CITY</b><small>Quartier Sicogi · Abidjan</small></div>
+<section id="mission" class="glass hidden"><small id="kicker">OBJECTIF · 01</small><b id="mission-title"></b><p id="mission-desc"></p><div class="track"><i id="progress"></i></div><div id="nearby">SUIVEZ LE REPÈRE JAUNE</div></section>
+<div id="joystick" class="hidden"><div id="knob"></div><small>BOUGER</small></div><nav id="actions" class="hidden"><button id="act" class="primary">✋<small>AGIR / DESCENDRE</small></button><button id="sprint">♟<small>COURIR</small></button><button id="map">▦<small>CARTE</small></button><button id="journal">▤<small>JOURNAL</small></button><button id="bag">▣<small>SAC</small></button><button id="life">♥<small>VIE</small></button></nav><div id="hint" class="hidden">GLISSER : CAMÉRA · JOYSTICK : BOUGER · AGIR : INTERAGIR</div>
+<div id="modal" class="modal"><article><button id="close" class="close">×</button><small class="eyebrow">ABIDJAN LIFE · YOP CITY</small><h1 id="modal-title">Bienvenue à Yop City</h1><p id="modal-text">Tu viens d’arriver dans le quartier. Awa, la gérante du maquis, a besoin d’un coup de main. Explore les rues, approche les habitants et découvre ta première mission.</p><button id="modal-action" class="big">ENTRER DANS YOP CITY →</button></article></div><div id="toast" class="toast hidden"></div></div><script type="module" src="/src/main.ts"></script></body></html>
